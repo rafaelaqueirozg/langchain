@@ -62,10 +62,17 @@ Each folder contains exercises and examples related to specific LangChain concep
 ### [Agents and Tools](3-agents-and-tools/README.md)
 
 - **Agents and Tools**: Examples demonstrating how to build reactive agents and integrate external tools with LangChain. The exercises show how to wire tools into agents, compose prompts for agent reasoning, and reuse prompt components from a prompt hub.
+  - **Custom Tools**: Creating custom tools with the `@tool` decorator.
+  - **ReAct Agents**: Implementing agents that reason and act.
+  - **Agent Executors**: Orchestrating agents with multiple tools.
+  - **Prompt Hub**: Using pre-defined prompts from the LangChain community.
 
-- `1-agent-react-and-tools.py`: Example of a reactive agent that uses one or more tools.
-- `2-agent-react-with-prompt-hub.py`: Agent example demonstrating integration with a prompt hub or reusable prompt components.
+### [Memory Management](4-memory-management/README.md)
 
+- **Chat History**: Implementing persistent conversation history.
+- **Message Memory**: Storing and retrieving messages within sessions.
+- **Memory Trimming**: Using sliding window techniques to manage limited context.
+- **Session Management**: Managing multiple conversation sessions.
 
 ## Requirements
 
