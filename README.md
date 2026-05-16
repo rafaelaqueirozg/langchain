@@ -40,13 +40,24 @@ pip install -r requirements.txt
 
 Each folder contains exercises and examples related to specific LangChain concepts:
 
-### Core Fundamentals
+### [Core Fundamentals](1-fundamentals/README.md)
 
 - **Introduction to LangChain**: Fundamental concepts and first integration with LLMs
 - **Integration with OpenAI**: Setting up and using OpenAI models with LangChain
 - **Integration with Google Gemini**: Setting up and using Google Gemini models with LangChain
 - **Prompt Templates**: Creating reusable prompt templates for dynamic input
 - **Chat Prompts**: Building conversational prompts for multi-turn interactions
+
+### [Chains and Processing](2-chains-and-processing/README.md)
+
+- **Starting with Chains**: Introduction to LangChain chains and their basic usage
+- **Chains with Decorators**: Using decorators to create custom chain functionality
+- **Runnable Lambda**: Implementing lambda functions within chain pipelines
+- **Processing Pipeline**: Building multi-step processing workflows with chains
+- **Text Splitters**: Splitting long texts in chunks for processing
+- **Summarization**: Implementing text summarization using LangChain chains
+- **Summarization with Map-Reduce**: Advanced summarization using map-reduce pattern for large documents
+- **Summarization Pipeline**: Complete pipeline for document summarization and processing
 
 ## Requirements
 
