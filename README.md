@@ -62,10 +62,10 @@ Each folder contains exercises and examples related to specific LangChain concep
 ### [Agents and Tools](3-agents-and-tools/README.md)
 
 - **Agents and Tools**: Examples demonstrating how to build reactive agents and integrate external tools with LangChain. The exercises show how to wire tools into agents, compose prompts for agent reasoning, and reuse prompt components from a prompt hub.
-  - **Custom Tools**: Creating custom tools with the `@tool` decorator.
-  - **ReAct Agents**: Implementing agents that reason and act.
-  - **Agent Executors**: Orchestrating agents with multiple tools.
-  - **Prompt Hub**: Using pre-defined prompts from the LangChain community.
+- **Custom Tools**: Creating custom tools with the `@tool` decorator.
+- **ReAct Agents**: Implementing agents that reason and act.
+- **Agent Executors**: Orchestrating agents with multiple tools.
+- **Prompt Hub**: Using pre-defined prompts from the LangChain community.
 
 ### [Memory Management](4-memory-management/README.md)
 
