@@ -59,6 +59,14 @@ Each folder contains exercises and examples related to specific LangChain concep
 - **Summarization with Map-Reduce**: Advanced summarization using map-reduce pattern for large documents
 - **Summarization Pipeline**: Complete pipeline for document summarization and processing
 
+### [Agents and Tools](3-agents-and-tools/README.md)
+
+- **Agents and Tools**: Examples demonstrating how to build reactive agents and integrate external tools with LangChain. The exercises show how to wire tools into agents, compose prompts for agent reasoning, and reuse prompt components from a prompt hub.
+
+- `1-agent-react-and-tools.py`: Example of a reactive agent that uses one or more tools.
+- `2-agent-react-with-prompt-hub.py`: Agent example demonstrating integration with a prompt hub or reusable prompt components.
+
+
 ## Requirements
 
 ### API Keys
