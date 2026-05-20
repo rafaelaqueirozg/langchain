@@ -40,7 +40,7 @@ pip install -r requirements.txt
 
 Each folder contains exercises and examples related to specific LangChain concepts:
 
-### [Core Fundamentals](1-fundamentals/README.md)
+### [1 - Core Fundamentals](1-fundamentals/README.md)
 
 - **Introduction to LangChain**: Fundamental concepts and first integration with LLMs
 - **Integration with OpenAI**: Setting up and using OpenAI models with LangChain
@@ -48,7 +48,7 @@ Each folder contains exercises and examples related to specific LangChain concep
 - **Prompt Templates**: Creating reusable prompt templates for dynamic input
 - **Chat Prompts**: Building conversational prompts for multi-turn interactions
 
-### [Chains and Processing](2-chains-and-processing/README.md)
+### [2 - Chains and Processing](2-chains-and-processing/README.md)
 
 - **Starting with Chains**: Introduction to LangChain chains and their basic usage
 - **Chains with Decorators**: Using decorators to create custom chain functionality
@@ -59,7 +59,7 @@ Each folder contains exercises and examples related to specific LangChain concep
 - **Summarization with Map-Reduce**: Advanced summarization using map-reduce pattern for large documents
 - **Summarization Pipeline**: Complete pipeline for document summarization and processing
 
-### [Agents and Tools](3-agents-and-tools/README.md)
+### [3 - Agents and Tools](3-agents-and-tools/README.md)
 
 - **Agents and Tools**: Examples demonstrating how to build reactive agents and integrate external tools with LangChain. The exercises show how to wire tools into agents, compose prompts for agent reasoning, and reuse prompt components from a prompt hub.
 - **Custom Tools**: Creating custom tools with the `@tool` decorator.
@@ -67,12 +67,21 @@ Each folder contains exercises and examples related to specific LangChain concep
 - **Agent Executors**: Orchestrating agents with multiple tools.
 - **Prompt Hub**: Using pre-defined prompts from the LangChain community.
 
-### [Memory Management](4-memory-management/README.md)
+### [4 - Memory Management](4-memory-management/README.md)
 
 - **Chat History**: Implementing persistent conversation history.
 - **Message Memory**: Storing and retrieving messages within sessions.
 - **Memory Trimming**: Using sliding window techniques to manage limited context.
 - **Session Management**: Managing multiple conversation sessions.
+
+### [5 - Loaders and Vector Database](5-loaders-and-vector-database/README.md)
+
+- **WebBaseLoader**: Loading data from web pages using LangChain's WebBaseLoader.
+- **PDF Loader**: Extracting and processing text from PDF documents.
+- **PGVector Ingestion**: Ingesting data into a PostgreSQL database with PGVector for vector storage.
+- **Vector Search**: Performing similarity searches on vectorized data stored in PGVector.
+
+
 
 ## Requirements
 
