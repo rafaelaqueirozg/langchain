@@ -11,4 +11,11 @@ Agents coordinate calls to language models and external tools to perform multi-s
 
 ## Overview
 
-The examples in this folder are lightweight, runnable Python scripts intended to illustrate common agent patterns and integrations.
+This folder contains practical examples designed to demonstrate how to build and integrate agents with external tools using LangChain. The scripts showcase:
+
+- **Agent Patterns**: Implementing reactive agents that dynamically decide which tools to use based on the task.
+- **Tool Integration**: Connecting agents to various tools, such as search engines, calculators, and custom functions.
+- **Prompt Engineering**: Crafting effective prompts for agent reasoning and tool selection.
+- **Community Resources**: Leveraging pre-defined prompts and components from the LangChain ecosystem.
+
+These examples are lightweight, runnable Python scripts that provide a hands-on approach to understanding and applying agent-based architectures in AI applications.
